@@ -1,4 +1,5 @@
-## Hi there 👋
+Hi, my name is Velzi7👋
+- I have a good understanding of many programming languages.
 
 <!--
 **velzy-7/velzy-7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
